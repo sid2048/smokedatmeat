@@ -7,8 +7,8 @@
     <meta name="description" content="Raise cattle, smoke the meat, keep the heat in the green, and pay rent every sundown." />
     <title>Meat Tycoon Empire</title>
     <link rel="icon" href="data:," />
-    <style>:root{--font: Galindo, "Baloo 2", Fredoka, "Arial Rounded MT Bold", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;--brown: #3b2412;--brown-dark: #2b1608;--wood-text: #4a2208;--cream: #fff4dc;--gold: #ffc93c;--gold-text: #ffe27a;color-scheme:dark}*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#1e1530;font-family:var(--font);-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;user-select:none;-webkit-user-select:none}#safe-probe{position:fixed;inset:0;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}.game{--r: .4px;position:fixed;left:0;top:0;width:480px;height:800px;overflow:hidden;background:#2a1a0e;box-shadow:0 0 calc(60 * var(--r)) #0009;font-weight:800}#playfield{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}.sr-only,.sr-only-focusable:not(:focus){position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}[hidden]{display:none!important}.targets{position:absolute;inset:0;pointer-events:none}.target{position:absolute;margin:0;padding:0;border:0;background:transparent;pointer-events:none;border-radius:calc(20 * var(--r))}.target:focus{outline:none}.target:focus-visible{outline:calc(8 * var(--r)) solid #6fd3ff;outline-offset:calc(-4 * var(--r));box-shadow:0 0 0 calc(14 * var(--r)) #6fd3ff40}.hud{position:absolute;inset:0;pointer-events:none;color:var(--cream)}.hud-top{position:absolute;left:calc(20 * var(--r));right:calc(20 * var(--r));top:calc(12 * var(--r))}.chips{display:grid;grid-template-columns:1fr 1fr 1.35fr}.chip{position:relative;margin:calc(6 * var(--r));height:calc(104 * var(--r));border-radius:calc(52 * var(--r));background:linear-gradient(#7a4a22f2,#4a2810f2);border:calc(5 * var(--r)) solid var(--brown-dark);display:flex;align-items:center;padding-left:calc(14 * var(--r));overflow:hidden;white-space:nowrap}.chip:before{content:"";position:absolute;left:calc(6 * var(--r));right:calc(6 * var(--r));top:calc(4 * var(--r));bottom:calc(50 * var(--r));border-radius:calc(40 * var(--r));background:#ffffff21}.chip img{width:calc(78 * var(--r));height:calc(78 * var(--r));object-fit:contain;flex:none}.chip span{margin-left:calc(10 * var(--r));font-size:calc(54 * var(--r));line-height:1;position:relative}.chip-cash span{color:var(--gold-text)}.chip-rep span{color:#ffb3b3}.chip-day span{color:var(--cream);font-size:calc(48 * var(--r))}.rent{position:relative;margin:calc(6 * var(--r)) max(60px, calc(130 * var(--r))) 0 calc(12 * var(--r));height:calc(64 * var(--r))}.rent-track{position:absolute;inset:0;border-radius:calc(32 * var(--r));background:#2b1608e6;border:calc(4 * var(--r)) solid var(--brown-dark);padding:calc(2 * var(--r));overflow:hidden}.rent-fill{height:100%;width:0;border-radius:calc(26 * var(--r));background:linear-gradient(90deg,#f2a23a,#7fd657)}.rent-gloss{position:absolute;left:calc(10 * var(--r));right:calc(10 * var(--r));top:calc(8 * var(--r));bottom:calc(30 * var(--r));border-radius:calc(14 * var(--r));background:#ffffff30}.rent span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:calc(36 * var(--r));color:#fff;white-space:nowrap;text-shadow:0 calc(3 * var(--r)) 0 rgba(43,22,8,.8)}.toast{position:absolute;left:50%;top:calc(560 * var(--r));transform:translate(-50%);padding:calc(16 * var(--r)) calc(40 * var(--r));border-radius:calc(40 * var(--r));background:#2b1608e6;border:calc(4 * var(--r)) solid var(--gold);color:var(--gold-text);font-size:calc(46 * var(--r));white-space:nowrap}.quests{position:absolute;left:calc(24 * var(--r));right:calc(24 * var(--r));bottom:calc(10 * var(--r));border-radius:calc(28 * var(--r));border:calc(5 * var(--r)) solid var(--brown-dark);padding:calc(8 * var(--r)) calc(28 * var(--r));background:linear-gradient(#e7b979f2,#b9824af2)}.quest{font-size:calc(34 * var(--r));line-height:1.3;color:var(--brown);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.quest.done{color:#2e7d1f}.pause-btn{--size: max(44px, calc(104 * var(--r)));position:absolute;right:calc(26 * var(--r));top:calc(128 * var(--r));width:var(--size);height:var(--size);border-radius:50%;border:calc(5 * var(--r)) solid var(--brown-dark);background:linear-gradient(#7a4a22f2,#4a2810f2);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}.pause-btn .bars{width:36%;height:40%;border-style:solid;border-color:var(--cream);border-width:0 calc(var(--size) * .12)}.pause-btn:focus-visible,.wood-btn:focus-visible,.toggle-btn:focus-visible,.buy-btn:focus-visible{outline:3px solid #6fd3ff;outline-offset:2px}.guide{position:absolute;inset:0;background:transparent;cursor:pointer}.guide-continue{position:absolute;left:calc(80 * var(--r));right:calc(80 * var(--r));top:calc(1290 * var(--r));height:calc(100 * var(--r));min-height:44px;border:0;background:transparent;color:transparent;font:inherit;cursor:pointer;border-radius:calc(30 * var(--r))}.guide-continue:focus{outline:none}.guide-continue:focus-visible{outline:3px solid #6fd3ff;outline-offset:2px}.screen{position:absolute;inset:0;overflow-x:hidden;overflow-y:auto;color:var(--cream)}.wood-btn{font-family:var(--font);font-weight:800;color:var(--wood-text);background:var(--img-btn) center / 100% 100% no-repeat,#c98a4a;background:var(--img-btn) center / 100% 100% no-repeat;border:0;padding:0 0 calc(8 * var(--r));cursor:pointer;display:block;margin-left:auto;margin-right:auto;min-height:44px;transition:transform .08s ease}.wood-btn:active{transform:scale(.97)}.wood-btn:disabled{filter:grayscale(.6) brightness(.8);cursor:wait}.title{background:#1e1530;overflow:hidden}.title-bg{position:absolute;inset:0;background:var(--img-splash) center / cover no-repeat;opacity:.25}.title-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 35%,#200f05bf)}.title-content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding:calc(30 * var(--r)) calc(60 * var(--r)) calc(40 * var(--r))}.title-headline{margin:0;flex:none;line-height:0}.title-headline img{width:calc(560 * var(--r));height:auto;max-height:calc(395 * var(--r));object-fit:contain}.title-art-wrap{flex:1 1 auto;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;margin:calc(10 * var(--r)) 0 calc(16 * var(--r))}.title-art{height:100%;max-height:calc(1000 * var(--r));max-width:100%;aspect-ratio:1 / 1;border-radius:calc(36 * var(--r));border:calc(6 * var(--r)) solid #6fd3ff;overflow:hidden;box-shadow:0 0 calc(40 * var(--r)) #6fd3ff73}.title-art img{width:100%;height:100%;object-fit:cover;display:block}.title-bottom{flex:none;width:100%}.title-instructions{border-radius:calc(30 * var(--r));background:#2b1608a6;border:calc(4 * var(--r)) solid var(--gold);padding:calc(12 * var(--r)) calc(30 * var(--r));margin-bottom:calc(16 * var(--r));text-align:center}.title-instructions p{margin:0;font-size:calc(36 * var(--r));line-height:1.25;color:var(--cream)}.title-instructions p.gold{color:var(--gold-text);margin-top:calc(8 * var(--r))}.btn-start{width:calc(560 * var(--r));height:calc(170 * var(--r));font-size:calc(76 * var(--r))}.title-best{margin:calc(10 * var(--r)) 0 0;text-align:center;font-size:calc(36 * var(--r));color:var(--gold-text)}.load-bar{margin:calc(8 * var(--r)) auto 0;width:calc(560 * var(--r));height:calc(16 * var(--r));border-radius:calc(8 * var(--r));background:#0006;overflow:hidden}#load-fill{width:0;height:100%;background:var(--gold);transition:width .15s}.summary{background:#200f05e6}.summary-label{position:absolute;left:50%;transform:translate(-50%);object-fit:contain}.summary-label.day{width:calc(860 * var(--r));height:calc(312 * var(--r));top:calc(160 * var(--r))}.summary-label.bankrupt{width:calc(620 * var(--r));height:calc(434 * var(--r));top:calc(90 * var(--r))}.sign{position:absolute;left:calc(60 * var(--r));right:calc(60 * var(--r));top:calc(560 * var(--r));height:calc(760 * var(--r));background:var(--img-sign) center / 100% 100% no-repeat;display:flex;align-items:center;justify-content:center}.sign-text{padding:calc(70 * var(--r)) calc(120 * var(--r));text-align:center}.sign-text h2{margin:0 0 calc(18 * var(--r));font-size:calc(54 * var(--r));color:var(--wood-text)}.sign-text p{margin:calc(6 * var(--r)) 0;font-size:calc(36 * var(--r));color:var(--brown);line-height:1.2}.sign-text p.accent{margin-top:calc(14 * var(--r));font-size:calc(40 * var(--r));color:#8a2a10}.btn-summary{position:absolute;left:50%;transform:translate(-50%);top:calc(1380 * var(--r));width:calc(620 * var(--r));height:calc(200 * var(--r));font-size:calc(72 * var(--r))}.btn-summary:active{transform:translate(-50%) scale(.97)}.btn-summary.again{font-size:calc(76 * var(--r))}.shop{background:#2a1a0e}.shop-bg{position:absolute;inset:0;background:var(--img-shopbg) center / cover no-repeat;opacity:.35;pointer-events:none}.shop-label{position:absolute;margin:0;left:50%;top:calc(40 * var(--r));transform:translate(-50%);line-height:0}.shop-label img{width:calc(620 * var(--r));height:calc(226 * var(--r));object-fit:contain}.shop-cash{position:absolute;left:50%;top:calc(280 * var(--r));transform:translate(-50%);padding:calc(10 * var(--r)) calc(40 * var(--r));border-radius:calc(40 * var(--r));background:#2b1608e6;border:calc(4 * var(--r)) solid var(--gold);display:flex;align-items:center;white-space:nowrap}.shop-cash img{width:calc(80 * var(--r));height:calc(80 * var(--r));object-fit:contain}.shop-cash #shop-cash{margin-left:calc(14 * var(--r));font-size:calc(56 * var(--r));color:var(--gold-text)}.shop-rent{margin-left:calc(24 * var(--r));font-size:calc(32 * var(--r));color:var(--cream);opacity:.9}.shop-grid{position:absolute;left:calc(20 * var(--r));right:calc(20 * var(--r));top:calc(395 * var(--r));height:calc(1110 * var(--r));display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr)}.card{position:relative;margin:calc(12 * var(--r));border-radius:calc(30 * var(--r));border:calc(6 * var(--r)) solid var(--brown-dark);background:linear-gradient(#f3d29a,#d4a262);padding:calc(14 * var(--r)) calc(18 * var(--r)) calc(16 * var(--r));display:flex;flex-direction:column;color:var(--brown);min-height:0}.card:before{content:"";position:absolute;left:calc(8 * var(--r));right:calc(8 * var(--r));top:calc(8 * var(--r));height:calc(50 * var(--r));border-radius:calc(22 * var(--r));background:#ffffff30}.card-head{display:flex;align-items:flex-start;min-height:calc(96 * var(--r));position:relative}.card-head img{width:calc(96 * var(--r));height:calc(96 * var(--r));object-fit:contain;flex:none}.card-names{margin-left:calc(12 * var(--r))}.card-name{font-size:calc(38 * var(--r));color:var(--wood-text);line-height:1.1}.card-level{font-size:calc(32 * var(--r));color:#8a2a10}.card-effect{flex:1 1 auto;font-size:calc(31 * var(--r));text-align:center;line-height:1.15;margin-top:calc(6 * var(--r));display:flex;align-items:center;justify-content:center;min-height:0}.buy-btn{font-family:var(--font);font-weight:800;color:var(--wood-text);background:var(--img-btn) center / 100% 100% no-repeat;border:0;padding:0 0 calc(8 * var(--r));cursor:pointer;width:calc(420 * var(--r));max-width:100%;height:calc(136 * var(--r));min-height:44px;margin:0 auto;font-size:calc(44 * var(--r));flex:none}.buy-btn[aria-disabled=true]{opacity:.5}.buy-btn:active{transform:scale(.97)}.shop-message{position:absolute;left:calc(40 * var(--r));right:calc(40 * var(--r));top:calc(1508 * var(--r));margin:0;text-align:center;font-size:calc(38 * var(--r));color:var(--cream);min-height:calc(50 * var(--r))}.btn-next-day{position:absolute;left:50%;transform:translate(-50%);top:calc(1584 * var(--r));width:calc(620 * var(--r));height:calc(190 * var(--r));font-size:calc(64 * var(--r))}.btn-next-day:active{transform:translate(-50%) scale(.97)}.pause{position:absolute;inset:0;background:#140a04b8;display:flex;align-items:center;justify-content:center}.pause-panel{width:calc(860 * var(--r));padding:calc(50 * var(--r)) calc(50 * var(--r)) calc(40 * var(--r));border-radius:calc(44 * var(--r));background:#2b1608f5;border:calc(8 * var(--r)) solid var(--gold);text-align:center}.pause-panel h2{margin:0 0 calc(10 * var(--r));font-size:calc(80 * var(--r));color:var(--gold-text)}.pause-note{margin:0 0 calc(30 * var(--r));font-size:calc(36 * var(--r));color:var(--cream)}.pause-panel .wood-btn{width:calc(560 * var(--r));height:calc(170 * var(--r));font-size:calc(70 * var(--r))}.toggle-btn{margin:calc(26 * var(--r)) auto 0;display:block;min-height:44px;min-width:44px;font-family:var(--font);font-weight:800;font-size:calc(40 * var(--r));color:var(--cream);background:#ffffff14;border:calc(4 * var(--r)) solid var(--cream);border-radius:calc(30 * var(--r));padding:calc(12 * var(--r)) calc(40 * var(--r));cursor:pointer}.pause-keys{margin:calc(26 * var(--r)) 0 0;font-size:calc(28 * var(--r));color:#fff4dcbf;line-height:1.3}.noscript{color:#fff;padding:2em}@media (prefers-reduced-motion: reduce){.wood-btn,.buy-btn,#load-fill{transition:none}}
-</style>
+    <style>:root{--font: Galindo, "Baloo 2", Fredoka, "Arial Rounded MT Bold", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;--brown: #3b2412;--brown-dark: #2b1608;--wood-text: #4a2208;--cream: #fff4dc;--gold: #ffc93c;--gold-text: #ffe27a;color-scheme:dark}*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#1e1530;font-family:var(--font);-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;user-select:none;-webkit-user-select:none}#safe-probe{position:fixed;inset:0;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}.game{--r: .4px;position:fixed;left:0;top:0;width:480px;height:800px;overflow:hidden;background:#2a1a0e;box-shadow:0 0 calc(60 * var(--r)) #0009;font-weight:800}#playfield{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}.sr-only,.sr-only-focusable:not(:focus){position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}[hidden]{display:none!important}.targets{position:absolute;inset:0;pointer-events:none}.target{position:absolute;margin:0;padding:0;border:0;background:transparent;pointer-events:none;border-radius:calc(20 * var(--r))}.target:focus{outline:none}.target:focus-visible{outline:calc(8 * var(--r)) solid #6fd3ff;outline-offset:calc(-4 * var(--r));box-shadow:0 0 0 calc(14 * var(--r)) #6fd3ff40}.hud{position:absolute;inset:0;pointer-events:none;color:var(--cream)}.hud-top{position:absolute;left:calc(20 * var(--r));right:calc(20 * var(--r));top:calc(12 * var(--r))}.chips{display:grid;grid-template-columns:1fr 1fr 1.35fr}.chip{position:relative;margin:calc(6 * var(--r));height:calc(104 * var(--r));border-radius:calc(52 * var(--r));background:linear-gradient(#7a4a22f2,#4a2810f2);border:calc(5 * var(--r)) solid var(--brown-dark);display:flex;align-items:center;padding-left:calc(14 * var(--r));overflow:hidden;white-space:nowrap}.chip:before{content:"";position:absolute;left:calc(6 * var(--r));right:calc(6 * var(--r));top:calc(4 * var(--r));bottom:calc(50 * var(--r));border-radius:calc(40 * var(--r));background:#ffffff21}.chip img{width:calc(78 * var(--r));height:calc(78 * var(--r));object-fit:contain;flex:none}.chip span{margin-left:calc(10 * var(--r));font-size:calc(54 * var(--r));line-height:1;position:relative}.chip-cash span{color:var(--gold-text)}.chip-rep span{color:#ffb3b3}.chip-day span{color:var(--cream);font-size:calc(48 * var(--r))}.rent{position:relative;margin:calc(6 * var(--r)) max(60px, calc(130 * var(--r))) 0 calc(12 * var(--r));height:calc(64 * var(--r))}.rent-track{position:absolute;inset:0;border-radius:calc(32 * var(--r));background:#2b1608e6;border:calc(4 * var(--r)) solid var(--brown-dark);padding:calc(2 * var(--r));overflow:hidden}.rent-fill{height:100%;width:0;border-radius:calc(26 * var(--r));background:linear-gradient(90deg,#f2a23a,#7fd657)}.rent-gloss{position:absolute;left:calc(10 * var(--r));right:calc(10 * var(--r));top:calc(8 * var(--r));bottom:calc(30 * var(--r));border-radius:calc(14 * var(--r));background:#ffffff30}.rent span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:calc(36 * var(--r));color:#fff;white-space:nowrap;text-shadow:0 calc(3 * var(--r)) 0 rgba(43,22,8,.8)}.toast{position:absolute;left:50%;top:calc(222 * var(--r));transform:translate(-50%);padding:calc(8 * var(--r)) calc(30 * var(--r));border-radius:calc(30 * var(--r));background:#2b1608f0;border:calc(3 * var(--r)) solid var(--gold);color:var(--gold-text);font-size:max(12px,calc(36 * var(--r)));white-space:nowrap;pointer-events:none}.quests{position:absolute;left:calc(24 * var(--r));right:calc(24 * var(--r));bottom:calc(10 * var(--r));border-radius:calc(28 * var(--r));border:calc(5 * var(--r)) solid var(--brown-dark);padding:calc(8 * var(--r)) calc(28 * var(--r));background:linear-gradient(#e7b979f2,#b9824af2)}.quest{font-size:calc(34 * var(--r));line-height:1.3;color:var(--brown);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.quest.done{color:#2e7d1f}.pause-btn{--size: max(44px, calc(104 * var(--r)));position:absolute;right:calc(26 * var(--r));top:calc(128 * var(--r));width:var(--size);height:var(--size);border-radius:50%;border:calc(5 * var(--r)) solid var(--brown-dark);background:linear-gradient(#7a4a22f2,#4a2810f2);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}.pause-btn .bars{width:36%;height:40%;border-style:solid;border-color:var(--cream);border-width:0 calc(var(--size) * .12)}.pause-btn:focus-visible,.wood-btn:focus-visible,.toggle-btn:focus-visible,.buy-btn:focus-visible{outline:3px solid #6fd3ff;outline-offset:2px}.guide{position:absolute;inset:0;background:transparent;cursor:pointer}.guide-continue{position:absolute;left:calc(80 * var(--r));right:calc(80 * var(--r));top:calc(1290 * var(--r));height:calc(100 * var(--r));min-height:44px;border:0;background:transparent;color:transparent;font:inherit;cursor:pointer;border-radius:calc(30 * var(--r))}.guide-continue:focus{outline:none}.guide-continue:focus-visible{outline:3px solid #6fd3ff;outline-offset:2px}.screen{position:absolute;inset:0;overflow-x:hidden;overflow-y:auto;color:var(--cream)}.wood-btn{font-family:var(--font);font-weight:800;color:var(--wood-text);background:var(--img-btn) center / 100% 100% no-repeat,#c98a4a;background:var(--img-btn) center / 100% 100% no-repeat;border:0;padding:0 0 calc(8 * var(--r));cursor:pointer;display:block;margin-left:auto;margin-right:auto;min-height:44px;transition:transform .08s ease}.wood-btn:active{transform:scale(.97)}.wood-btn:disabled{filter:grayscale(.6) brightness(.8);cursor:wait}.title{background:#1e1530;overflow:hidden}.title-bg{position:absolute;inset:0;background:var(--img-splash) center / cover no-repeat;opacity:.25}.title-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 35%,#200f05bf)}.title-content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding:calc(30 * var(--r)) calc(60 * var(--r)) calc(40 * var(--r))}.title-headline{margin:0;flex:none;line-height:0}.title-headline img{width:calc(560 * var(--r));height:auto;max-height:calc(395 * var(--r));object-fit:contain}.title-art-wrap{flex:1 1 auto;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;margin:calc(10 * var(--r)) 0 calc(16 * var(--r))}.title-art{height:100%;max-height:calc(1000 * var(--r));max-width:100%;aspect-ratio:1 / 1;border-radius:calc(36 * var(--r));border:calc(6 * var(--r)) solid #6fd3ff;overflow:hidden;box-shadow:0 0 calc(40 * var(--r)) #6fd3ff73}.title-art img{width:100%;height:100%;object-fit:cover;display:block}.title-bottom{flex:none;width:100%}.title-instructions{border-radius:calc(30 * var(--r));background:#2b1608a6;border:calc(4 * var(--r)) solid var(--gold);padding:calc(12 * var(--r)) calc(30 * var(--r));margin-bottom:calc(16 * var(--r));text-align:center}.title-instructions p{margin:0;font-size:calc(36 * var(--r));line-height:1.25;color:var(--cream)}.title-instructions p.gold{color:var(--gold-text);margin-top:calc(8 * var(--r))}.btn-start{width:calc(560 * var(--r));height:calc(170 * var(--r));font-size:calc(76 * var(--r))}.title-best{margin:calc(10 * var(--r)) 0 0;text-align:center;font-size:calc(36 * var(--r));color:var(--gold-text)}.load-bar{margin:calc(8 * var(--r)) auto 0;width:calc(560 * var(--r));height:calc(16 * var(--r));border-radius:calc(8 * var(--r));background:#0006;overflow:hidden}#load-fill{width:0;height:100%;background:var(--gold);transition:width .15s}.summary{background:#200f05e6}.summary-label{position:absolute;left:50%;transform:translate(-50%);object-fit:contain}.summary-label.day{width:calc(860 * var(--r));height:calc(312 * var(--r));top:calc(160 * var(--r))}.summary-label.bankrupt{width:calc(620 * var(--r));height:calc(434 * var(--r));top:calc(90 * var(--r))}.sign{position:absolute;left:calc(60 * var(--r));right:calc(60 * var(--r));top:calc(560 * var(--r));height:calc(760 * var(--r));background:var(--img-sign) center / 100% 100% no-repeat;display:flex;align-items:center;justify-content:center}.sign-text{padding:calc(70 * var(--r)) calc(120 * var(--r));text-align:center}.sign-text h2{margin:0 0 calc(18 * var(--r));font-size:calc(54 * var(--r));color:var(--wood-text)}.sign-text p{margin:calc(6 * var(--r)) 0;font-size:calc(36 * var(--r));color:var(--brown);line-height:1.2}.sign-text p.accent{margin-top:calc(14 * var(--r));font-size:calc(40 * var(--r));color:#8a2a10}.btn-summary{position:absolute;left:50%;transform:translate(-50%);top:calc(1380 * var(--r));width:calc(620 * var(--r));height:calc(200 * var(--r));font-size:calc(72 * var(--r))}.btn-summary:active{transform:translate(-50%) scale(.97)}.btn-summary.again{font-size:calc(76 * var(--r))}.shop{background:#2a1a0e}.shop-bg{position:absolute;inset:0;background:var(--img-shopbg) center / cover no-repeat;opacity:.35;pointer-events:none}.shop-label{position:absolute;margin:0;left:50%;top:calc(40 * var(--r));transform:translate(-50%);line-height:0}.shop-label img{width:calc(620 * var(--r));height:calc(226 * var(--r));object-fit:contain}.shop-cash{position:absolute;left:50%;top:calc(280 * var(--r));transform:translate(-50%);padding:calc(10 * var(--r)) calc(40 * var(--r));border-radius:calc(40 * var(--r));background:#2b1608e6;border:calc(4 * var(--r)) solid var(--gold);display:flex;align-items:center;white-space:nowrap}.shop-cash img{width:calc(80 * var(--r));height:calc(80 * var(--r));object-fit:contain}.shop-cash #shop-cash{margin-left:calc(14 * var(--r));font-size:calc(56 * var(--r));color:var(--gold-text)}.shop-rent{margin-left:calc(24 * var(--r));font-size:calc(32 * var(--r));color:var(--cream);opacity:.9}.shop-grid{position:absolute;left:calc(20 * var(--r));right:calc(20 * var(--r));top:calc(395 * var(--r));height:calc(1110 * var(--r));display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:max(calc(316 * var(--r)),124px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;scrollbar-width:thin;padding-bottom:calc(70 * var(--r));-webkit-mask-image:linear-gradient(#000 calc(100% - 60 * var(--r)),transparent);mask-image:linear-gradient(#000 calc(100% - 60 * var(--r)),transparent)}.card{position:relative;margin:calc(12 * var(--r));border-radius:calc(30 * var(--r));border:calc(6 * var(--r)) solid var(--brown-dark);background:linear-gradient(#f3d29a,#d4a262);padding:calc(14 * var(--r)) calc(18 * var(--r)) calc(16 * var(--r));display:flex;flex-direction:column;color:var(--brown);min-height:0}.card:before{content:"";position:absolute;left:calc(8 * var(--r));right:calc(8 * var(--r));top:calc(8 * var(--r));height:calc(50 * var(--r));border-radius:calc(22 * var(--r));background:#ffffff30}.card-head{display:flex;align-items:flex-start;min-height:calc(96 * var(--r));position:relative}.card-head img{width:calc(96 * var(--r));height:calc(96 * var(--r));object-fit:contain;flex:none}.card-names{margin-left:calc(12 * var(--r))}.card-name{font-size:calc(38 * var(--r));color:var(--wood-text);line-height:1.1}.card-level{font-size:calc(32 * var(--r));color:#8a2a10}.card-effect{flex:1 1 auto;font-size:calc(31 * var(--r));text-align:center;line-height:1.15;margin-top:calc(6 * var(--r));display:flex;align-items:center;justify-content:center;min-height:0}.buy-btn{font-family:var(--font);font-weight:800;color:var(--wood-text);background:var(--img-btn) center / 100% 100% no-repeat;border:0;padding:0 0 calc(8 * var(--r));cursor:pointer;width:calc(420 * var(--r));max-width:100%;height:calc(120 * var(--r));min-height:44px;margin:0 auto;font-size:calc(44 * var(--r));flex:none}.buy-btn[aria-disabled=true]{opacity:.5}.buy-btn:active{transform:scale(.97)}.shop-message{position:absolute;left:calc(40 * var(--r));right:calc(40 * var(--r));top:calc(1508 * var(--r));margin:0;text-align:center;font-size:calc(38 * var(--r));color:var(--cream);min-height:calc(50 * var(--r))}.btn-next-day{position:absolute;left:50%;transform:translate(-50%);top:calc(1584 * var(--r));width:calc(620 * var(--r));height:calc(190 * var(--r));font-size:calc(64 * var(--r))}.btn-next-day:active{transform:translate(-50%) scale(.97)}.pause{position:absolute;inset:0;background:#140a04b8;display:flex;align-items:center;justify-content:center}.pause-panel{width:calc(860 * var(--r));padding:calc(50 * var(--r)) calc(50 * var(--r)) calc(40 * var(--r));border-radius:calc(44 * var(--r));background:#2b1608f5;border:calc(8 * var(--r)) solid var(--gold);text-align:center}.pause-panel h2{margin:0 0 calc(10 * var(--r));font-size:calc(80 * var(--r));color:var(--gold-text)}.pause-note{margin:0 0 calc(30 * var(--r));font-size:calc(36 * var(--r));color:var(--cream)}.pause-panel .wood-btn{width:calc(560 * var(--r));height:calc(170 * var(--r));font-size:calc(70 * var(--r))}.toggle-btn{margin:calc(26 * var(--r)) auto 0;display:block;min-height:44px;min-width:44px;font-family:var(--font);font-weight:800;font-size:calc(40 * var(--r));color:var(--cream);background:#ffffff14;border:calc(4 * var(--r)) solid var(--cream);border-radius:calc(30 * var(--r));padding:calc(12 * var(--r)) calc(40 * var(--r));cursor:pointer}.pause-keys{margin:calc(26 * var(--r)) 0 0;font-size:calc(28 * var(--r));color:#fff4dcbf;line-height:1.3}.noscript{color:#fff;padding:2em}@media (prefers-reduced-motion: reduce){.wood-btn,.buy-btn,#load-fill{transition:none}}
+.day-one-coach{position:absolute;left:calc(28 * var(--r));right:max(60px,calc(152 * var(--r)));top:calc(232 * var(--r));padding:3px 0;color:#fff4dc;background:#2b1608c9;border-radius:8px;font-size:max(12px,calc(32 * var(--r)));line-height:1.25;text-align:center;white-space:nowrap;pointer-events:none}.counter-help{position:absolute;left:calc(24 * var(--r));right:calc(24 * var(--r));top:calc(1593 * var(--r));color:#2b1608;font-size:max(11px,calc(28 * var(--r)));line-height:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}</style>
     </head>
   <body>
     <div id="boot-msg" style="position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;background:#1e1530;color:#fff4dc;font:600 18px/1.4 system-ui,sans-serif;text-align:center">
@@ -32,15 +32,17 @@
           <div class="chips">
             <div class="chip chip-cash"><img data-src="cash.webp" alt="" /><span id="hud-cash" aria-label="Cash">$50</span></div>
             <div class="chip chip-rep"><img data-src="rep.webp" alt="" /><span id="hud-rep" aria-label="Reputation">10</span></div>
-            <div class="chip chip-day"><img data-src="clock.webp" alt="" /><span id="hud-day">Day 1 2:30</span></div>
+            <div class="chip chip-day"><img data-src="clock.webp" alt="" /><span id="hud-day">Day 1 3:00</span></div>
           </div>
           <div class="rent">
             <div class="rent-track"><div id="hud-rent-fill" class="rent-fill"></div></div>
             <div class="rent-gloss"></div>
-            <span id="hud-rent">Rent due at sundown: $50 / $30</span>
+            <span id="hud-rent">Today $0 / $20 rent · savings cover it</span>
           </div>
         </div>
+        <div id="day-one-coach" class="day-one-coach" role="status" aria-live="polite" aria-atomic="true" hidden></div>
         <div id="hud-toast" class="toast" hidden></div>
+        <div id="counter-help" class="counter-help" aria-label="Shared counter. Plating stores food here; tap a customer to serve.">COUNTER 0/4 · No plates ready</div>
         <div class="quests" aria-label="Today's quests">
           <div id="quest-0" class="quest"></div>
           <div id="quest-1" class="quest"></div>
@@ -55,7 +57,7 @@
       <div id="guide" class="guide" role="dialog" aria-modal="true" aria-labelledby="guide-title" hidden>
         <h2 id="guide-title" class="sr-only">How stars work</h2>
         <p class="sr-only">
-          Hungry cows die after 20 seconds without food. Sad moos warn you. Feed: grass is worth 2 stars, macadamia 5. Smoke: keep the heat in the green zone. Bonus: macadamia beef with
+          To serve: move a done smoker's plate to the shared counter, then tap a matching customer. Tap an unwanted counter plate twice to sell it cheaply. Tourists arrive on Day 2 and want macadamia beef; food critics arrive on Day 3 and want 4 or more stars. Hungry cows have 45 seconds on Day 1 and 20 seconds on later days before they die. Sad moos warn you. Feed: grass is worth 2 stars, macadamia 5. Smoke: keep the heat in the green zone. Bonus: macadamia beef with
           applewood adds half a star. You lose stars when the smoker is too hot, too cold, or the meat burns (1 star). The
           stars under a cooking smoker are the best possible plate; they become final once it is done. Critics want 4 or
           more stars.
@@ -71,8 +73,8 @@
           <div class="title-art-wrap"><div class="title-art"><img data-src="bg_splash.webp" alt="A glowing lightning-outlined cow above a red-hot meat smoker on a stormy night" /></div></div>
           <div class="title-bottom">
             <div class="title-instructions">
-              <p>Feed hungry cows within 20 seconds. Keep smoke heat in the green.</p>
-              <p class="gold">Serve customers and pay rent every sundown!</p>
+              <p>A gentle first day. Keep your cows fed and smoke heat green.</p>
+              <p class="gold">Plate to counter, then tap guests. Pay rent!</p>
             </div>
             <button id="btn-start" class="wood-btn btn-start" type="button" disabled>START</button>
             <p id="title-best" class="title-best">Loading the smokehouse...</p>
@@ -128,21 +130,38 @@
         z = [90, 240, 390],
         D = 628,
         F = 638,
-        B = 650,
+        B = 644,
         kt = 50,
         At = 10,
         M = 12,
         ot = 150,
         ie = 14,
         ne = [0, .6, .8, 1, 1.4, 1.9],
-        ae = 4,
-        oe = ot - 8;
+        ae = 4;
     const COW_STARVE_SECONDS = 20;
-    const COW_DEATH_SECONDS = 1.8;
+    const COW_DEATH_SECONDS = 2.6;   // wobble, keel over, ghost rises
+    const COW_ZAP_SECONDS = .6;      // brief electrocution before the pen empties
     const COW_HUNGER_MOO_FULLNESS = 35;
+    // Day one is a training round. Later days retain the original balance.
+    const DAY_ONE = Object.freeze({
+        duration: 180, rent: 20, fullnessDrain: 4, starvationSeconds: 45,
+        heatDecayMult: .4, plateGrace: 25, firstGuest: 22,
+        guestInterval: 20, patienceMult: 2.2
+    });
+
+    // Days 2-4 ease from the training values to full speed (ramp 1/3, 2/3, 1).
+    const FULL_SPEED = Object.freeze({
+        duration: 150, fullnessDrain: 8, starvationSeconds: 20,
+        heatDecayMult: 1, plateGrace: 10, firstGuest: 3, patienceMult: 1
+    });
+    // Days 5+: rent compounds and customers arrive faster and pay more.
+    const LATE_GAME = Object.freeze({ rentGrowth: 1.25, payGrowth: .03, busyFloorStep: .3, busyFloorMin: 2.5 });
+    function rampOf(day) { return day <= 1 ? 0 : Math.min(1, (day - 1) / 3); }
+    function lerp(a, b, t) { return a + (b - a) * t; }
 
     function Q(n) {
-        return 30 + 15 * (n - 1)
+        if (n <= 4) return DAY_ONE.rent + 15 * (n - 1);
+        return Math.round(65 * Math.pow(LATE_GAME.rentGrowth, n - 4) / 5) * 5
     }
     const re = 8,
         ce = 5,
@@ -228,6 +247,16 @@
             name: "Nut Supplier",
             prices: [50, 100],
             effect: n => n >= 2 ? "Macadamia costs $3" : `Macadamia $${ut[n]} -> $${ut[n+1]}`
+        }, {
+            id: "silo",
+            name: "Feed Silo",
+            prices: [80, 180, 320],
+            effect: n => n >= 3 ? "Cows grow 60% faster" : `Cows grow ${20*(n+1)}% faster`
+        }, {
+            id: "menu",
+            name: "Premium Menu",
+            prices: [120, 260, 450],
+            effect: n => n >= 3 ? "Meals pay 45% more" : `Meals pay ${15*(n+1)}% more`
         }],
         me = q.map(n => n.id);
 
@@ -262,12 +291,12 @@
         return Math.max(1, Math.min(5, Math.round((n + t) / 2 + (e === "perfect" ? .5 : 0))))
     }
 
-    function be(n, t, e, s) {
+    function be(n, t, e, s, payMult = 1) {
         const i = U[t],
             a = n.pair === "perfect" ? 1.5 : n.pair === "classic" ? 1.2 : 1,
             o = n.burnt ? 1 : n.stars,
             r = Math.round(6 * (e / s)),
-            c = Math.round(ie * ne[o] * i.mult * a * (n.burnt ? .5 : 1));
+            c = Math.round(ie * ne[o] * i.mult * a * (n.burnt ? .5 : 1) * payMult);
         return {
             food: c,
             tip: r,
@@ -291,7 +320,9 @@
                 firebox: 0,
                 counter: 0,
                 tables: 0,
-                supplier: 0
+                supplier: 0,
+                silo: 0,
+                menu: 0
             }, this.shopMessage = "", this.listeners = [], this.rng = (e = t.rng) != null ? e : Math.random, this.cosmeticRng = (s = t.cosmeticRng) != null ? s : Math.random, this.resetRun(), this.phase = "title"
         }
         setRng(t) {
@@ -333,12 +364,26 @@
         get macCost() {
             return ut[this.upgrades.supplier]
         }
+        get ramp() { return rampOf(this.day); }
+        get dayDuration() { return Math.round(lerp(DAY_ONE.duration, FULL_SPEED.duration, this.ramp)); }
+        get fullnessDrain() { return lerp(DAY_ONE.fullnessDrain, FULL_SPEED.fullnessDrain, this.ramp); }
+        get starvationSeconds() { return Math.round(lerp(DAY_ONE.starvationSeconds, FULL_SPEED.starvationSeconds, this.ramp)); }
+        get plateGrace() { return Math.round(lerp(DAY_ONE.plateGrace, FULL_SPEED.plateGrace, this.ramp)); }
         get heatDecay() {
-            return le * (1 - .2 * this.upgrades.firebox)
+            return le * (1 - .2 * this.upgrades.firebox) * lerp(DAY_ONE.heatDecayMult, FULL_SPEED.heatDecayMult, this.ramp)
         }
         get patienceMult() {
-            const t = this.day === 1 ? 1.4 : this.day === 2 ? 1.15 : 1;
-            return (1 + .2 * this.upgrades.tables) * t
+            return (1 + .2 * this.upgrades.tables) * lerp(DAY_ONE.patienceMult, FULL_SPEED.patienceMult, this.ramp)
+        }
+        get guestInterval() {
+            const lateDays = Math.max(0, this.day - 4);
+            const floor = Math.max(LATE_GAME.busyFloorMin, 4 - LATE_GAME.busyFloorStep * lateDays);
+            const full = Math.max(floor, 9 - this.rep * .06 - this.day * .3);
+            return lerp(DAY_ONE.guestInterval, full, this.ramp);
+        }
+        get growthRate() { return ce * (1 + .2 * this.upgrades.silo); }
+        get payMult() {
+            return (1 + .15 * this.upgrades.menu) * (1 + LATE_GAME.payGrowth * Math.max(0, this.day - 4));
         }
         penX(t) {
             return lt(t, this.penCount)
@@ -375,8 +420,10 @@
                 firebox: 0,
                 counter: 0,
                 tables: 0,
-                supplier: 0
-            }, this.cows = [this.makeCow("growing", 45, 70, 1), this.makeCow("growing", 5, 0, 0), this.makeCow("empty", 0, 0, 0)], this.smokers = [this.makeSmoker(), this.makeSmoker()], this.plates = [], this.puffs = [], this.lastSummary = null, this.shopMessage = "", this.paused = !1, this.startDay()
+                supplier: 0,
+                silo: 0,
+                menu: 0
+            }, this.cows = [this.makeCow("growing", 45, 100, 1), this.makeCow("growing", 5, 100, 1), this.makeCow("empty", 0, 0, 0)], this.smokers = [this.makeSmoker(), this.makeSmoker()], this.plates = [], this.puffs = [], this.lastSummary = null, this.shopMessage = "", this.paused = !1, this.startDay()
         }
         makeCow(t, e, s, i) {
             return {
@@ -406,15 +453,45 @@
             }
         }
         startDay() {
-            this.dayTime = 0, this.dayRevenue = 0, this.dayServed = 0, this.dayLost = 0, this.dayStarSum = 0, this.customers = [null, null, null], this.popup = null, this.guideOpen = !1, this.floats = [], this.spawnTimer = 3, this.quests = this.rollQuests(), this.setPhase("playing"), this.showToast(`Day ${this.day} - Rent due: $${Q(this.day)}`)
+            this.serviceEffects = [];
+            this.serviceNotice = "";
+            this.serviceNoticeTime = 0;
+            this.dayTime = 0, this.dayRevenue = 0, this.dayServed = 0, this.dayLost = 0, this.dayStarSum = 0, this.customers = [null, null, null], this.popup = null, this.guideOpen = !1, this.floats = [], this.spawnTimer = lerp(DAY_ONE.firstGuest, FULL_SPEED.firstGuest, this.ramp), this.sellArm = null, this.servedTypes = {}, this.quests = this.rollQuests(), this.setPhase("playing"), this.showToast(`Day ${this.day} - Rent due: $${this.rent}`)
         }
         get rent() {
             return Q(this.day)
         }
         get timeLeft() {
-            return Math.max(0, ot - this.dayTime)
+            return Math.max(0, this.dayDuration - this.dayTime)
+        }
+        introHint() {
+            if (this.day === 2 && !this.servedTypes.tourist) {
+                const waiting = this.customers.some(c => c && c.type === "tourist");
+                const hasMacBeef = this.plates.some(p => p.mac) || this.cows.some(c => c.state !== "empty" && J(c));
+                return waiting && !hasMacBeef ? "Tourists: feed macadamia half+ meals." : "New: tourists want macadamia beef.";
+            }
+            if (this.day === 3 && !this.servedTypes.critic) return "New: critics want 4+ star plates.";
+            return "";
+        }
+        coachHint() { return this.day === 1 ? this.trainingHint() : this.introHint(); }
+        trainingHint() {
+            if (this.day !== 1) return "";
+            if (this.popup) return this.popup.kind === "feed" ? "Choose grass (free) or macadamia." : "Choose wood to start smoking.";
+            if (this.smokers.some(s => s.state === "done")) return "Tap DONE: move food to counter.";
+            if (this.customers.some((_, i) => this.servingPlateIndex(i) >= 0)) return "Tap a green guest to serve.";
+            if (this.cows.some(c => c.state === "growing" && c.fullness <= 0)) return "Tap grass to feed a hungry cow.";
+            if (this.cows.some(c => c.state === "ready") && this.smokers.some(s => s.state === "idle")) return "Tap READY cow, then choose wood.";
+            if (this.smokers.some(s => s.state === "cooking")) return "Tap the smoker: keep heat green.";
+            if (this.plates.length) return "Plates are safe. Wait for a guest.";
+            if (this.cows.some(c => c.state === "growing")) return "Calves are fed. Wait for READY.";
+            return "Buy a calf to try another batch.";
         }
         rollQuests() {
+            if (this.day === 1) return [
+                { kind: "serve", goal: 2, progress: 0, reward: 15, done: false },
+                { kind: "raise", goal: 2, progress: 0, reward: 15, done: false },
+                { kind: "earn", goal: 40, progress: 0, reward: 15, done: false }
+            ];
             const t = 10 + 5 * this.day,
                 e = [{
                     kind: "serve",
@@ -524,6 +601,7 @@
                 s = this.penX(t),
                 i = 210;
             if (e.state === "dying") return m("dying");
+            if (e.state === "zapping") return m("zapping");
             return e.state === "empty" ? this.cash < M ? (this.refuse(`Need $${M}`, s, i), m("cash")) : (this.cash -= M, this.cows[t] = this.makeCow("growing", 0, 0, 0), this.cows[t].pulse = 1, this.float(`-$${M}`, s, i, 1, .85, .3), this.sound("moo"), this.emit({
                 type: "message",
                 text: `Bought a calf for $${M}.`,
@@ -562,7 +640,7 @@
             const i = this.smokers.findIndex(o => o.state === "idle");
             if (i < 0) return this.refuse("Smokers are full!", this.penX(t), 210), m("smokers-full");
             const a = this.smokers[i];
-            return a.state = "cooking", a.progress = 0, a.heat = de, a.zoneTime = 0, a.feedStars = Ct(s), a.mac = J(s), a.wood = e, a.pulse = 1, this.cows[t] = this.makeCow("empty", 0, 0, 0), this.float(e === "apple" ? "Applewood smoke!" : "Hickory smoke!", this.smokerX(i), 320, 1, .8, .5), this.sound("sizzle"), this.bumpQuest("raise"), S
+            return a.state = "cooking", a.progress = 0, a.heat = de, a.zoneTime = 0, a.feedStars = Ct(s), a.mac = J(s), a.wood = e, a.pulse = 1, this.cows[t] = Object.assign({}, s, { state: "zapping", zapTime: 0, zapSmoker: i, pulse: 0 }), this.float(e === "apple" ? "Applewood smoke!" : "Hickory smoke!", this.smokerX(i), 320, 1, .8, .5), this.sound("zap"), this.bumpQuest("raise"), S
         }
         tapSmoker(t) {
             if (!this.canAct) return m("not-playing");
@@ -576,6 +654,9 @@
             const a = this.forecast(e),
                 o = a.stars,
                 r = a.pair;
+            this.serviceEffects.push({ kind: "plate", fromX: s, fromY: 420,
+                toX: this.plateX(this.plates.length), toY: B + 24, age: 0, duration: .65 });
+            this.announceService("Plated here — not served yet");
             return this.plates.push({
                 stars: o,
                 mac: e.mac,
@@ -584,9 +665,59 @@
                 pair: r
             }), this.float(`${o}-star plate!`, s, i, 1, .9, .3), r === "perfect" ? (this.float("Perfect Pair!", s, i - 28, 1, .6, 1), this.bumpQuest("perfect")) : r === "classic" && this.float("Classic Pair", s, i - 28, .7, .9, 1), o >= 4 && this.bumpQuest("quality"), this.smokers[t] = this.makeSmoker(), this.sound("ding"), this.emit({
                 type: "message",
-                text: `Plated a ${o}-star plate.`,
+                text: `Added a ${o}-star plate to the shared counter. Not served yet.`,
                 tone: "good"
             }), S
+        }
+        customerName(index) {
+            const customer = this.customers[index];
+            return customer ? `${customer.type === "critic" ? "Critic" : U[customer.type].label} #${index + 1}` : `Guest #${index + 1}`;
+        }
+        servingPlateIndex(index) {
+            if (!this.validIndex(index, this.customers.length)) return -1;
+            const customer = this.customers[index];
+            if (!customer || customer.enter < 1) return -1;
+            let selected = -1;
+            for (let i = 0; i < this.plates.length; i++)
+                if (we(customer.type, this.plates[i]) && (selected < 0 || this.plates[i].stars < this.plates[selected].stars)) selected = i;
+            return selected;
+        }
+        announceService(text) {
+            this.serviceNotice = text;
+            this.serviceNoticeTime = 3.2;
+        }
+        counterMessage() {
+            const prefix = `COUNTER ${this.plates.length}/${this.maxPlates}`;
+            if (this.serviceNoticeTime > 0) return `${prefix} · ${this.serviceNotice}`;
+            if (!this.plates.length) return `${prefix} · No plates ready`;
+            if (this.customers.some((_, i) => this.servingPlateIndex(i) >= 0)) return `${prefix} · Tap a green guest to serve`;
+            if (this.plates.length >= this.maxPlates) return `${prefix} · Full: tap a plate twice to sell`;
+            if (this.customers.some(c => c && c.enter >= 1)) return `${prefix} · No match: tap plate twice to sell`;
+            return `${prefix} · Waiting for guests`;
+        }
+        plateSellValue(plate) {
+            return Math.max(1, Math.round(be(plate, "trucker", 0, 1).food * .5));
+        }
+        armedPlateIndex() { return this.sellArm ? this.plates.indexOf(this.sellArm.plate) : -1; }
+        tapPlate(index) {
+            if (!this.canAct) return m("not-playing");
+            if (!this.validIndex(index, this.plates.length)) return m("no-plate");
+            const plate = this.plates[index], value = this.plateSellValue(plate), x = this.plateX(index);
+            if (!this.sellArm || this.sellArm.plate !== plate) {
+                this.sellArm = { plate, time: 3 };
+                this.announceService(`Tap again to sell for $${value}`);
+                return { ok: true, armed: true };
+            }
+            this.sellArm = null;
+            this.plates.splice(index, 1);
+            this.cash += value, this.dayRevenue += value, this.totalRevenue += value;
+            this.float(`+$${value}`, x, B - 14, .9, .9, .5);
+            this.announceService(`Sold plate +$${value}`);
+            this.sound("cash");
+            this.emit({ type: "message", text: `Sold a ${plate.burnt ? "burnt" : plate.stars + "-star"} plate for $${value}.`, tone: "info" });
+            for (const quest of this.quests) quest.kind === "earn" && !quest.done && (quest.progress = 0);
+            this.bumpQuest("earn", this.dayRevenue);
+            return S;
         }
         tapCustomer(t) {
             if (!this.canAct) return m("not-playing");
@@ -595,22 +726,26 @@
             if (!e || e.enter < 1) return m("no-customer");
             const s = z[t],
                 i = D - 130;
-            let a = -1;
-            for (let l = 0; l < this.plates.length; l++) we(e.type, this.plates[l]) && (a < 0 || this.plates[l].stars < this.plates[a].stars) && (a = l);
+            const a = this.servingPlateIndex(t);
             if (a < 0) {
                 e.shake = .5;
                 const l = e.type === "tourist" ? "Wants macadamia beef!" : e.type === "critic" ? "Wants 4+ stars!" : "No meat ready!";
                 return this.refuse(l, s, i), m("no-plate")
             }
+            const recipient = this.customerName(t);
+            const fromX = this.plateX(a);
             const o = this.plates.splice(a, 1)[0],
                 r = o.burnt ? 1 : o.stars,
                 {
                     tip: c,
                     pay: h
-                } = be(o, e.type, e.patience, e.maxPatience);
-            this.cash += h, this.dayRevenue += h, this.totalRevenue += h, this.dayServed++, this.dayStarSum += r, this.rep = Math.min(99, this.rep + (e.type === "critic" ? 3 : r >= 4 ? 2 : 1)), this.float(`+$${h}`, s, i, .4, 1, .4), c >= 4 && this.float("Fast service tip!", s, i - 26, .9, 1, .6), this.customers[t] = null, this.sound("cash"), this.emit({
+                } = be(o, e.type, e.patience, e.maxPatience, this.payMult);
+            this.serviceEffects.push({ kind: "serve", fromX, fromY: B + 24,
+                toX: s, toY: 594, age: 0, duration: 1.3, name: recipient, pay: h, slot: t });
+            this.announceService(`${recipient} served +$${h}`);
+            this.cash += h, this.dayRevenue += h, this.totalRevenue += h, this.dayServed++, this.dayStarSum += r, this.rep = Math.min(99, this.rep + (e.type === "critic" ? 3 : r >= 4 ? 2 : 1)), this.float(`+$${h}`, s, i, .4, 1, .4), c >= 4 && this.float("Fast service tip!", s, i - 26, .9, 1, .6), this.servedTypes[e.type] = true, this.customers[t] = null, this.sound("cash"), this.emit({
                 type: "message",
-                text: `Served ${U[e.type].label} for $${h}.`,
+                text: `Served ${recipient} for $${h}.`,
                 tone: "good"
             }), this.bumpQuest("serve"), e.type === "critic" && this.bumpQuest("critic");
             for (const l of this.quests) l.kind === "earn" && !l.done && (l.progress = 0);
@@ -625,11 +760,18 @@
                     this.cows[index] = this.makeCow("empty", 0, 0, 0);
                 return;
             }
+            if (cow.state === "zapping") {
+                cow.zapTime += dt;
+                if (cow.zapTime >= COW_ZAP_SECONDS - $t)
+                    this.cows[index] = this.makeCow("empty", 0, 0, 0);
+                return;
+            }
             if (cow.state !== "growing") return;
             const fullnessBefore = cow.fullness;
+            const drain = this.fullnessDrain;
             if (fullnessBefore > 0) {
-                cow.fullness = Math.max(0, fullnessBefore - re * dt);
-                cow.growth = Math.min(100, cow.growth + ce * Math.min(dt, fullnessBefore / re));
+                cow.fullness = Math.max(0, fullnessBefore - drain * dt);
+                cow.growth = Math.min(100, cow.growth + this.growthRate * Math.min(dt, fullnessBefore / drain));
                 if (cow.growth >= 100 - $t) {
                     cow.growth = 100;
                     cow.state = "ready";
@@ -640,9 +782,9 @@
                 }
             }
             if (cow.fullness <= 0) {
-                cow.starveTime += Math.max(0, dt - fullnessBefore / re);
-                if (cow.starveTime >= COW_STARVE_SECONDS - $t) {
-                    cow.starveTime = COW_STARVE_SECONDS;
+                cow.starveTime += Math.max(0, dt - fullnessBefore / drain);
+                if (cow.starveTime >= this.starvationSeconds - $t) {
+                    cow.starveTime = this.starvationSeconds;
                     cow.state = "dying";
                     cow.deathTime = 0;
                     if (this.popup && this.popup.pen === index) this.dismissPopup();
@@ -654,7 +796,7 @@
             if (cow.fullness <= COW_HUNGER_MOO_FULLNESS) {
                 cow.mooTimer -= dt;
                 if (cow.mooTimer <= 0) {
-                    const critical = cow.starveTime >= COW_STARVE_SECONDS - 5;
+                    const critical = cow.starveTime >= this.starvationSeconds - 5;
                     this.sound(critical ? "starvingMoo" : "sadMoo");
                     cow.mooTimer = critical ? 3 : cow.fullness <= 0 ? 5 : 7;
                 }
@@ -666,7 +808,7 @@
             for (let index = 0; index < this.cows.length; index++) this.updateCow(index, t);
             for (let s = 0; s < this.smokers.length; s++) {
                 const i = this.smokers[s];
-                i.pulse = Math.max(0, i.pulse - t * 3), i.state === "cooking" ? (i.heat = Math.max(0, i.heat - this.heatDecay * t), i.heat >= j && i.heat <= H && (i.zoneTime += t), i.progress += t / ht, i.progress >= 1 - $t && (i.progress = 1, i.state = "done", i.doneTimer = Mt, i.pulse = 1, this.sound("ding"), this.emit({
+                i.pulse = Math.max(0, i.pulse - t * 3), i.state === "cooking" ? (i.heat = Math.max(0, i.heat - this.heatDecay * t), i.heat >= j && i.heat <= H && (i.zoneTime += t), i.progress += t / ht, i.progress >= 1 - $t && (i.progress = 1, i.state = "done", i.doneTimer = this.plateGrace, i.pulse = 1, this.sound("ding"), this.emit({
                     type: "message",
                     text: `Smoker ${s+1} is done. Plate it before it burns.`,
                     tone: "info"
@@ -682,8 +824,8 @@
                     tone: "bad"
                 }), this.smokers[s] = this.makeSmoker()))
             }
-            const e = this.day === 1 ? 11 : Math.max(4, 9 - this.rep * .06 - this.day * .3);
-            if (this.spawnTimer -= t, this.spawnTimer <= 0 && this.dayTime < oe) {
+            const e = this.guestInterval;
+            if (this.spawnTimer -= t, this.spawnTimer <= 0 && this.dayTime < this.dayDuration - 8) {
                 this.spawnTimer = e * (.75 + this.rng() * .5);
                 const s = this.customers.findIndex(i => i === null);
                 s >= 0 && (this.customers[s] = this.makeCustomer())
@@ -696,12 +838,14 @@
                     tone: "bad"
                 })))
             }
-            this.dayTime >= ot - $t && this.endDay()
+            this.dayTime >= this.dayDuration - $t && this.endDay()
         }
         makeCustomer() {
             const t = this.rng(),
-                e = this.day === 1 ? .08 : Math.min(.35, .12 + this.day * .05),
-                s = t < e ? "critic" : t < e + .3 ? "tourist" : "trucker",
+                // Day 1 truckers only; tourists join on day 2, critics on day 3.
+                e = this.day <= 2 ? 0 : this.day === 3 ? .15 : Math.min(.35, .12 + this.day * .05),
+                tourists = this.day === 1 ? 0 : .3,
+                s = t < e ? "critic" : t < e + tourists ? "tourist" : "trucker",
                 i = U[s].patience * this.patienceMult;
             return {
                 type: s,
@@ -712,6 +856,10 @@
             }
         }
         updateEffects(t) {
+            this.serviceNoticeTime = Math.max(0, this.serviceNoticeTime - t);
+            if (this.sellArm && ((this.sellArm.time -= t) <= 0 || !this.plates.includes(this.sellArm.plate))) this.sellArm = null;
+            for (const effect of this.serviceEffects) effect.age += t;
+            this.serviceEffects = this.serviceEffects.filter(effect => effect.age < effect.duration);
             for (const e of this.floats) e.t += t, e.y -= 28 * t;
             if (this.floats = this.floats.filter(e => e.t < 1.6), this.puffTimer -= t, this.puffTimer <= 0) {
                 this.puffTimer = .18;
@@ -760,7 +908,7 @@
             return this.totalRevenue + (this.day - 1) * 50
         }
         goToShop() {
-            return this.phase !== "summary" ? m("not-summary") : (this.shopMessage = "Rent rises tomorrow - spend wisely!", this.setPhase("shop"), S)
+            return this.phase !== "summary" ? m("not-summary") : (this.shopMessage = this.day === 1 ? "Tomorrow: tourists want macadamia beef!" : this.day === 2 ? "Tomorrow: critics want 4+ star plates!" : "Rent rises tomorrow - spend wisely!", this.setPhase("shop"), S)
         }
         nextDay() {
             return this.phase !== "shop" && this.phase !== "summary" ? m("bad-phase") : (this.day++, this.startDay(), S)
@@ -834,7 +982,7 @@
         pt = 350,
         Pt = 420 + at / 2 + 10,
         Rt = Pt,
-        ke = D + 40;
+        ke = F; // Customer taps stop at the counter edge; plates are not serve buttons.
 
     function Nt(n, t) {
         const e = 480 / n.penCount;
@@ -858,6 +1006,8 @@
             height: Pt - pt
         }
     }
+
+    const CARD_TOP = 497;
 
     function Bt(n) {
         return {
@@ -914,9 +1064,16 @@
                 kind: "customer",
                 index: s
             };
+        for (let s = 0; s < n.plates.length; s++)
+            if (Z(t, e, plateRect(n, s))) return { kind: "plate", index: s };
         return {
             kind: "none"
         }
+    }
+
+    function plateRect(n, s) {
+        const w = 480 / n.maxPlates;
+        return { x: w * s, y: F, width: w, height: 70 };
     }
 
     function Me(n, t, e, s = 84) {
@@ -1133,7 +1290,7 @@
         render(t, e) {
             this.reduced = e.reducedMotion;
             const s = this.ctx;
-            s.setTransform(this.pixelScale, 0, 0, this.pixelScale, 0, 0), s.imageSmoothingEnabled = !0, s.imageSmoothingQuality = "high", this.drawBackground(), this.drawPens(t), this.drawSmokers(t), this.drawShop(t), this.drawPopup(t), this.drawFloats(t), t.guideOpen && this.drawStarGuide(t)
+            s.setTransform(this.pixelScale, 0, 0, this.pixelScale, 0, 0), s.imageSmoothingEnabled = !0, s.imageSmoothingQuality = "high", this.drawBackground(), this.drawPens(t), this.drawSmokers(t), this.drawShop(t), this.drawServiceEffects(t), this.drawPopup(t), this.drawFloats(t), t.guideOpen && this.drawStarGuide(t)
         }
         drawImg(t, e, s, i, a, o = 1) {
             const r = this.sprites[t],
@@ -1268,6 +1425,38 @@
             const o = t.createLinearGradient(0, 352, 0, 372);
             o.addColorStop(0, "rgba(0,0,0,0.25)"), o.addColorStop(1, "rgba(0,0,0,0)"), t.fillStyle = o, t.fillRect(0, 352, 480, 20)
         }
+        // A sprite filled with one colour (ghost, electric glow, x-ray), cached per colour.
+        tintedSprite(name, color) {
+            this.tintCache || (this.tintCache = new Map);
+            const key = `${name}|${color}`;
+            if (this.tintCache.has(key)) return this.tintCache.get(key);
+            const img = this.sprites[name];
+            if (!img) return null;
+            const c = document.createElement("canvas");
+            c.width = img.naturalWidth || img.width, c.height = img.naturalHeight || img.height;
+            const g = c.getContext("2d");
+            g.drawImage(img, 0, 0), g.globalCompositeOperation = "source-in", g.fillStyle = color, g.fillRect(0, 0, c.width, c.height);
+            this.tintCache.set(key, c);
+            return c;
+        }
+        drawTinted(name, color, cx, bottom, width, alpha) {
+            const img = this.tintedSprite(name, color);
+            if (!img || alpha <= 0) return;
+            const h = width / tt[name].aspect, ctx = this.ctx, prev = ctx.globalAlpha;
+            ctx.globalAlpha = prev * Math.min(1, alpha), ctx.drawImage(img, cx - width / 2, bottom - h, width, h), ctx.globalAlpha = prev;
+        }
+        bolt(x1, y1, x2, y2, seed, glow) {
+            const ctx = this.ctx, steps = 6, pts = [[x1, y1]];
+            for (let k = 1; k < steps; k++) {
+                const f = k / steps, j = Math.sin((seed * 31 + k * 17) * 12.9898) * 43758.5453;
+                pts.push([x1 + (x2 - x1) * f + (j - Math.floor(j) - .5) * 26, y1 + (y2 - y1) * f]);
+            }
+            pts.push([x2, y2]);
+            for (const [w, c] of [[8, glow], [2.5, "#ffffff"]]) {
+                ctx.beginPath(), pts.forEach(([x, y], k) => k ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+                ctx.strokeStyle = c, ctx.lineWidth = w, ctx.lineJoin = "round", ctx.stroke();
+            }
+        }
         drawSadCowFace(x, y, scale, progress, time) {
             const ctx = this.ctx;
             this.ellipse(u.cream, x, y, 14 * scale, 14 * scale, u.outline, 2);
@@ -1281,24 +1470,119 @@
             const drop = this.reduced ? 4 : (time * 18) % 16;
             this.ellipse("#6fd3ff", x + 7 * scale, y + (2 + drop) * scale, 2.5 * scale, 4 * scale);
         }
+        // Starvation: wobble and buckle (0-0.55s), keel over with a bounce and dust
+        // (0.55-1.05s), lie still and fade while a haloed ghost floats up (to 2.6s).
         drawDyingCow(state, cow, index, x, ground, scale) {
-            const progress = Math.min(1, cow.deathTime / COW_DEATH_SECONDS);
-            const fall = Math.min(1, progress / .55);
-            const eased = fall * fall * (3 - 2 * fall);
-            const opacity = Math.min(1, (1 - progress) / .4);
-            const ctx = this.ctx;
-            ctx.save();
-            ctx.globalAlpha = opacity;
-            ctx.translate(x, ground - 8 + (this.reduced ? 0 : 12 * eased));
-            if (!this.reduced) { ctx.rotate(.6 * eased); ctx.scale(1, 1 - .45 * eased); }
-            const width = (cow.growth < 50 ? 88 + cow.growth * .4 : 110 + cow.growth * .4) * scale;
-            this.sprite(cow.growth < 50 ? "calf" : "cow", 0, 0, width);
+            const T = Math.min(cow.deathTime, COW_DEATH_SECONDS), ctx = this.ctx, red = this.reduced;
+            const name = cow.growth < 50 ? "calf" : "cow";
+            const w = (cow.growth < 50 ? 88 + cow.growth * .4 : 110 + cow.growth * .4) * scale, h = w / tt[name].aspect;
+            const ease = v => v * v * (3 - 2 * v), WOBBLE = .55, FALL = 1.05, FADE = 1.35;
+            const dir = index % 2 ? -1 : 1;
+            // Side-view sprite, so "keeling over" is the cartoon flop onto its back, legs up.
+            let rot = 0, squash = 1, dx = 0, hop = 0;
+            if (red) rot = T >= WOBBLE ? Math.PI : 0;
+            else if (T < WOBBLE) { const p = T / WOBBLE; rot = Math.sin(T * 24) * .14 * p; squash = 1 - .14 * p; dx = Math.sin(T * 24) * 4 * p; }
+            else if (T < FALL) { const p = ease((T - WOBBLE) / (FALL - WOBBLE)); rot = Math.PI * p; hop = Math.sin(p * Math.PI) * 24; }
+            else {
+                const b = Math.min(1, (T - FALL) / .35);
+                rot = Math.PI + (T > FALL + .35 && T < FALL + .9 ? Math.sin(T * 40) * .03 : 0);   // leg twitch
+                squash = 1 - Math.sin(b * Math.PI) * .14;                                           // impact squash
+            }
+            const bodyAlpha = T < FADE ? 1 : Math.max(0, 1 - (T - FADE) / .9);
+            ctx.save(), ctx.globalAlpha *= bodyAlpha;
+            ctx.translate(x + dx, ground - 6 - h / 2 * squash - hop), ctx.rotate(rot * dir), ctx.scale(1, squash);
+            // Crop the sprite's grass patch under the hooves so it doesn't float above upturned legs.
+            const CUT = .115, body = (img, a = 1) => {
+                if (!img || a <= 0) return;
+                const iw = img.naturalWidth || img.width, ih = img.naturalHeight || img.height, prev = ctx.globalAlpha;
+                ctx.globalAlpha = prev * a, ctx.drawImage(img, 0, 0, iw, ih * (1 - CUT), -w / 2, -h / 2, w, h * (1 - CUT)), ctx.globalAlpha = prev;
+            };
+            body(this.sprites[name]);
+            if (T >= FALL - .1) body(this.tintedSprite(name, "#3a2a20"), .25);   // dull, lifeless tint
             ctx.restore();
-            ctx.save();
-            ctx.globalAlpha = opacity;
-            this.drawSadCowFace(x, ground - 90 * scale - (this.reduced ? 0 : progress * 14), Math.max(.8, scale), progress, state.time);
-            ctx.restore();
-            this.text("Cow died :(", x, 196, 480 / state.penCount - 6, 15, u.red);
+            // sweat/tears while wobbling
+            if (!red && T < FALL)
+                for (let k = 0; k < 3; k++) {
+                    const ph = (T * 2.2 + k / 3) % 1;
+                    this.ellipse(`rgba(111,211,255,${.9 * (1 - ph)})`, x + (k - 1) * 22 * scale, ground - h - 4 + ph * 30, 2.5, 4);
+                }
+            // dust puffs on impact
+            if (T >= FALL && T < FALL + .6) {
+                const p = (T - FALL) / .6;
+                for (let k = -2; k <= 2; k++)
+                    this.ellipse(`rgba(214,190,150,${.55 * (1 - p)})`, x + k * (14 + 26 * p) * scale, ground - 6 - (red ? 0 : 10 * p) - Math.abs(k) * 3, (7 + 9 * p) * scale, (5 + 6 * p) * scale);
+            }
+            // ghost with halo and little wings
+            if (T >= FALL + .05) {
+                const g = (T - FALL - .05) / (COW_DEATH_SECONDS - FALL - .05);
+                const rise = red ? 18 : 18 + g * 75, sway = red ? 0 : Math.sin(T * 5) * 6;
+                const ga = .6 * Math.min(1, g * 4) * (1 - Math.max(0, (g - .7) / .3));
+                const gw = w * .78, gh = gw / tt[name].aspect, gx = x + sway, gb = ground - 10 - rise;
+                ctx.save(), ctx.globalAlpha *= ga;
+                const flap = red ? 0 : Math.sin(T * 14) * 4;
+                this.ellipse("#ffffff", gx - gw * .42, gb - gh * .62, 12 * scale, (7 + flap) * scale, "rgba(140,170,200,0.9)", 1.5);
+                this.ellipse("#ffffff", gx + gw * .42, gb - gh * .62, 12 * scale, (7 - flap) * scale, "rgba(140,170,200,0.9)", 1.5);
+                this.drawTinted(name, "#ffffff", gx, gb, gw, 1);
+                ctx.beginPath(), ctx.ellipse(gx, gb - gh - 7, 16 * scale, 5 * scale, 0, 0, Math.PI * 2);
+                ctx.strokeStyle = u.gold, ctx.lineWidth = 3, ctx.stroke();
+                ctx.restore();
+            }
+            if (T > .25) this.text("Starved :(", x, 196, 480 / state.penCount - 6, 15, u.red);
+        }
+        // Electrocution: 0.6s of crackling bolts, a jittering glowing cow with two
+        // brief x-ray frames (well under 3 flashes/s), then it collapses into a spark
+        // that shoots into the smoker.
+        drawZappedCow(state, cow, index, x, ground, scale) {
+            const T = Math.min(cow.zapTime, COW_ZAP_SECONDS), ctx = this.ctx, red = this.reduced;
+            const name = cow.growth < 50 ? "calf" : "cow";
+            const w0 = (cow.growth < 50 ? 88 + cow.growth * .4 : 110 + cow.growth * .4) * scale, h0 = w0 / tt[name].aspect;
+            const frame = red ? 0 : Math.floor(T / .05);
+            const rnd = k => { const v = Math.sin((frame * 97 + k * 31 + index * 13) * 12.9898) * 43758.5453; return v - Math.floor(v); };
+            const SHRINK = .42, shrink = T < SHRINK ? 1 : Math.max(0, 1 - (T - SHRINK) / (COW_ZAP_SECONDS - SHRINK - .06));
+            const jx = red ? 0 : (rnd(1) - .5) * 8, jy = red ? 0 : (rnd(2) - .5) * 5;
+            const cx = x + jx, bottom = ground - 6 + jy, w = w0 * (.25 + .75 * shrink), mid = bottom - h0 * .5 * (.5 + .5 * shrink);
+            const glow = ctx.createRadialGradient(cx, mid, 0, cx, mid, w0 * .9);
+            glow.addColorStop(0, `rgba(160,240,255,${.55 * (shrink || .4)})`), glow.addColorStop(1, "rgba(160,240,255,0)");
+            ctx.fillStyle = glow, ctx.fillRect(cx - w0, mid - w0, w0 * 2, w0 * 2);
+            if (shrink > 0) {
+                const xray = !red && ((T >= .08 && T < .16) || (T >= .26 && T < .34));
+                this.drawTinted(name, "#7ff6ff", cx, bottom + 3, w * 1.08, .9 * shrink);
+                if (xray) {
+                    this.drawTinted(name, "#17173d", cx, bottom, w, shrink);
+                    ctx.save(), ctx.globalAlpha *= shrink, ctx.strokeStyle = "#e9fbff", ctx.lineWidth = 2.5, ctx.lineCap = "round";
+                    const top = bottom - w / tt[name].aspect, L = cx - w * .32, Rr = cx + w * .32, sp = top + (bottom - top) * .4;
+                    ctx.beginPath(), ctx.moveTo(L, sp), ctx.lineTo(Rr, sp);
+                    for (let k = 0; k < 5; k++) { const rx = L + (Rr - L) * (k + .5) / 5; ctx.moveTo(rx, sp), ctx.lineTo(rx, sp + (bottom - top) * .22); }
+                    for (const lx of [L + 6, L + 18, Rr - 18, Rr - 6]) ctx.moveTo(lx, sp + (bottom - top) * .25), ctx.lineTo(lx, bottom - 4);
+                    ctx.moveTo(Rr, sp), ctx.lineTo(cx + w * .38, top + (bottom - top) * .32);
+                    ctx.stroke();
+                    const sx = cx + w * .4, sy = top + (bottom - top) * .26, sr = Math.max(6, w * .075);
+                    this.ellipse("#e9fbff", sx, sy, sr, sr * .85), this.ellipse("#17173d", sx - sr * .35, sy - sr * .1, sr * .22, sr * .26), this.ellipse("#17173d", sx + sr * .35, sy - sr * .1, sr * .22, sr * .26);
+                    ctx.restore();
+                } else {
+                    this.sprite(name, cx, bottom, w, shrink);
+                    this.drawTinted(name, "#e8fbff", cx, bottom, w, .4 * shrink);
+                }
+            }
+            if (T < SHRINK + .06) {
+                const n = red ? 1 : 2;
+                for (let b = 0; b < n; b++) this.bolt(cx + (rnd(10 + b) - .5) * 70, ground - 225, cx + (rnd(20 + b) - .5) * w0 * .5, bottom - h0 * .55, frame * 7 + b, "rgba(127,246,255,0.45)");
+                if (!red) {
+                    ctx.strokeStyle = "#ffe27a", ctx.lineWidth = 2, ctx.beginPath();
+                    for (let k = 0; k < 7; k++) {
+                        const a = rnd(30 + k) * Math.PI * 2, r1 = w0 * .3, r2 = r1 + 10 + rnd(40 + k) * 14;
+                        ctx.moveTo(cx + Math.cos(a) * r1, mid + Math.sin(a) * r1 * .6), ctx.lineTo(cx + Math.cos(a) * r2, mid + Math.sin(a) * r2 * .6);
+                    }
+                    ctx.stroke();
+                }
+                this.text("ZAP!", x, ground - h0 - 34, 120, 22, "#7ff6ff");
+            } else {
+                const p = (T - SHRINK - .06) / (COW_ZAP_SECONDS - SHRINK - .06), sx = state.smokerX(cow.zapSmoker), sy = 392;
+                const bx = x + (sx - x) * p, by = mid + (sy - mid) * p - Math.sin(p * Math.PI) * 40;
+                this.ellipse("rgba(127,246,255,0.5)", bx, by, 14, 14), this.ellipse("#ffffff", bx, by, 6, 6);
+                ctx.beginPath(), ctx.ellipse(x, mid, 20 + 60 * p, 8 + 24 * p, 0, 0, Math.PI * 2);
+                ctx.strokeStyle = `rgba(200,250,255,${.8 * (1 - p)})`, ctx.lineWidth = 3, ctx.stroke();
+            }
         }
         drawPens(t) {
             const e = t.penCount,
@@ -1324,14 +1608,18 @@
                     this.drawDyingCow(t, o, a, r, c, s);
                     continue;
                 }
+                if (o.state === "zapping") {
+                    this.drawZappedCow(t, o, a, r, c, s);
+                    continue;
+                }
                 const h = o.growth / 100,
                     l = 1 + this.motion(o.pulse * .12),
                     f = o.state === "ready" ? this.motion(Math.abs(Math.sin(t.time * 5)) * 6) : this.motion(Math.sin(t.time * 2 + a) * 1.5);
                 o.growth < 50 ? this.sprite("calf", r, c - f, (88 + h * 40) * l * s) : this.sprite("cow", r, c - f, (110 + h * 40) * l * s);
                 const g = c - 150;
-                if (o.feedCount > 0) {
+                if (o.macCount > 0) {
                     const b = J(o),
-                        y = b ? `MACADAMIA ${o.macCount}/${o.feedCount}` : `Mac ${o.macCount}/${o.feedCount}`;
+                        y = b ? `MAC BEEF ${o.macCount}/${o.feedCount}` : `Mac meals ${o.macCount}/${o.feedCount}`;
                     this.pill(y, r, g - 26, 11, b ? u.gold : "rgba(43,22,8,0.85)", b ? u.dark : u.cream, i - 6)
                 }
                 if (o.state === "growing")
@@ -1340,7 +1628,7 @@
                         const badge = hungryBadgeRect(t, a);
                         const badgeX = badge.x + badge.width / 2;
                         const badgeY = badge.y + badge.height / 2;
-                        const left = Math.max(0, Math.ceil(COW_STARVE_SECONDS - o.starveTime));
+                        const left = Math.max(0, Math.ceil(t.starvationSeconds - o.starveTime));
                         const hungerLabel = left <= 5 ? `Starving! ${left}s` : `Hungry! ${left}s`;
                         this.ellipse(`rgba(255,255,255,${b})`, badgeX, badgeY, badge.width / 2, badge.height / 2, u.outline, 2), this.drawImg("grass", badgeX - 10, badgeY - 17, 20, 20 / .594), this.text(hungerLabel, r, g + 18, i - 6, 15, u.red)
                     } else this.bar(r - 36 * s, g + 20, 72 * s, 9, o.fullness / 100, u.gold);
@@ -1395,10 +1683,10 @@
                         this.starPath(je + 15 / 2, o - 50 + 15 / 2, 15 / 2), e.fillStyle = "rgba(232,80,58,0.6)", e.fill()
                     }
                     let N, nt = u.cream;
-                    y ? (N = "Too cold: losing stars!", nt = u.coolBlue) : b ? (N = "Too hot: losing stars!", nt = u.red) : W.stars >= 5 ? (N = "Max stars! Keep it green", nt = u.green) : W.feed < 4 ? N = "Macadamia feed = more stars" : W.pair !== "perfect" ? N = "Mac + Applewood = +1/2 star" : N = "Green heat keeps stars", this.text(N, a, o - 13, h, 12, nt)
+                    y ? (N = "Too cold: losing stars!", nt = u.coolBlue) : b ? (N = "Too hot: losing stars!", nt = u.red) : W.stars >= 5 ? (N = "Max stars! Keep it green", nt = u.green) : N = "Keep heat green until done", this.text(N, a, o - 13, h, 12, nt)
                 } else {
                     const l = this.motion(Math.abs(Math.sin(t.time * 6)) * 8);
-                    this.drawImg("plate", a - 45, c - 28 - l, 90, 90 / 1.736), this.text("TAP to plate!", a, c + 28, 160, 16, u.gold), this.bar(a - 56, o - 30, 112, 14, i.doneTimer / Mt, i.doneTimer < 4 ? u.red : u.green);
+                    this.drawImg("plate", a - 45, c - 28 - l, 90, 90 / 1.736), this.text("TAP -> COUNTER", a, c + 28, 160, 16, u.gold), this.bar(a - 56, o - 30, 112, 14, i.doneTimer / t.plateGrace, i.doneTimer < 4 ? u.red : u.green);
                     const f = t.forecast(i);
                     this.text("FINAL", a, o - 68, 110, 10, u.gold), this.starMeter(f.stars, a, o - 50, 15), this.text(i.doneTimer < 4 ? "Burns to 1 star soon!" : "Plate it before it burns", a, o - 13, h, 12, i.doneTimer < 4 ? u.red : u.gold)
                 }
@@ -1417,15 +1705,23 @@
                     f = 122;
                 this.drawImg(h, r - f * l / 2, D + 42 - f, f * l, f, c);
                 const g = D - 112;
-                this.roundRect(u.white, u.outline, 3, r - 50, g - 18, 100, 46, 14), i.type === "tourist" ? (this.drawImg("macadamia", r - 44, g - 12, 40, 27), this.starBadge("1+", r + 22, g - 8, 26)) : i.type === "critic" ? this.starBadge("4+", r, g - 10, 30, "#B0281A") : (this.drawImg("plate", r - 44, g - 10, 44, 25), this.starBadge("1+", r + 22, g - 8, 26));
+                // Compact order card above the customer's head (customer stays visible).
+                const eligible = t.servingPlateIndex(s) >= 0, cw = 136, ch = 56, left = r - cw / 2, top = CARD_TOP;
+                const action = i.enter < 1 ? "Arriving..." : eligible ? "TAP TO SERVE" : !t.plates.length ? "No plate yet" : i.type === "tourist" ? "Needs mac beef" : i.type === "critic" ? "Needs 4+ stars" : "No match";
+                this.roundRect(u.white, eligible ? "#2E7D1F" : u.outline, eligible ? 4 : 2, left, top, cw, ch, 12);
+                this.roundRect(eligible ? u.green : "#e0d4bd", null, 0, left + 4, top + 4, cw - 8, 18, 8);
+                this.text(action, r, top + 3, cw - 14, 13, u.dark, false);
+                this.ellipse(u.dark, left + 16, top + 36, 10, 10);
+                this.text(`${s + 1}`, left + 16, top + 29, 16, 12, u.gold, false);
+                i.type === "tourist" ? (this.drawImg("macadamia", left + 30, top + 25, 33, 22), this.starBadge("1+", left + 98, top + 25, 22)) : i.type === "critic" ? this.starBadge("4+", r + 8, top + 24, 24, "#B0281A") : (this.drawImg("plate", left + 30, top + 26, 38, 22), this.starBadge("1+", left + 98, top + 25, 22));
                 const _ = i.patience / i.maxPatience;
-                this.bar(r - 40, g + 32, 80, 11, _, _ > .5 ? u.green : _ > .25 ? u.gold : u.red)
+                this.bar(left + 30, top + ch - 8, cw - 38, 6, _, _ > .5 ? u.green : _ > .25 ? u.gold : u.red)
             }
             if (this.counterLayer) {
                 const s = this.ctx;
                 s.save(), s.setTransform(1, 0, 0, 1, 0, 0), s.drawImage(this.counterLayer, 0, Math.floor(F * this.pixelScale)), s.restore()
             }
-            const e = Math.min(96, 480 / t.maxPlates - 6);
+            const e = Math.min(86, 480 / t.maxPlates - 6);
             for (let s = 0; s < t.maxPlates; s++) {
                 const i = t.plateX(s),
                     a = t.plates[s];
@@ -1434,6 +1730,28 @@
                     continue
                 }
                 this.drawImg("plate", i - e / 2, B, e, e / 1.736), a.burnt ? (this.ellipse("rgba(26,16,8,0.7)", i + 6, B + 22, 30, 14), this.starBadge("1", i, B + e / 1.736 - 12, 24, "#5A2A1A")) : this.starBadge(`${a.stars}`, i, B + e / 1.736 - 12, 24, a.stars >= 4 ? "#2E7D1F" : u.dark), a.mac && this.drawImg("macadamia", i + 26, B - 8, 26, 17)
+            }
+            const armed = t.armedPlateIndex();
+            if (armed >= 0) {
+                const x = t.plateX(armed), bx = Math.max(64, Math.min(416, x)), value = t.plateSellValue(t.plates[armed]);
+                this.roundRect(null, u.gold, 3, x - e / 2 - 4, B - 4, e + 8, e / 1.736 + 10, 10);
+                this.roundRect("#2b1608", u.gold, 2, bx - 62, B - 34, 124, 26, 12);
+                this.text(`TAP AGAIN: SELL $${value}`, bx, B - 31, 116, 12, u.gold, false);
+            }
+        }
+        drawServiceEffects(t) {
+            for (const effect of t.serviceEffects) {
+                const p = Math.min(1, effect.age / .55);
+                if (!this.reduced && p < 1) {
+                    const x = effect.fromX + (effect.toX - effect.fromX) * p;
+                    const y = effect.fromY + (effect.toY - effect.fromY) * p - Math.sin(p * Math.PI) * 45;
+                    this.drawImg("plate", x - 22, y - 13, 44, 44 / 1.736, .85);
+                }
+                if (effect.kind === "serve" && !t.customers[effect.slot]) {
+                    this.roundRect("#fff4dc", u.green, 3, effect.toX - 66, 576, 132, 54, 12);
+                    this.text(`${effect.name} served`, effect.toX, 579, 124, 13, u.dark, false);
+                    this.text(`+$${effect.pay}`, effect.toX, 600, 124, 20, "#2e7d1f", false);
+                }
             }
         }
         drawPopup(t) {
@@ -1445,7 +1763,9 @@
                 const c = r.x + r.width / 2;
                 let h = "",
                     l = !0;
-                o.id === "grass" && (this.drawImg("grass", c - 16, r.y + 4, 32, 32 / .594), h = "FREE"), o.id === "mac" && (this.drawImg("macadamia", c - 30, r.y + 14, 60, 40), h = `$${t.macCost}`, l = t.cash >= t.macCost), o.id === "hickory" && (this.drawImg("hickory", c - 30, r.y + 14, 60, 40), h = "Hickory"), o.id === "apple" && (this.drawImg("applewood", c - 28, r.y + 8, 56, 45), h = "Apple"), this.text(h, c, r.y + r.height - 28, r.width, 16, l ? u.dark : u.red, !1)
+                o.id === "grass" && (this.drawImg("grass", c - 10, r.y + 4, 20, 20 / .594), h = "FREE"), o.id === "mac" && (this.drawImg("macadamia", c - 25, r.y + 7, 50, 33), h = `$${t.macCost}`, l = t.cash >= t.macCost), o.id === "hickory" && (this.drawImg("hickory", c - 30, r.y + 14, 60, 40), h = "Hickory"), o.id === "apple" && (this.drawImg("applewood", c - 28, r.y + 8, 56, 45), h = "Apple");
+                if (o.id === "grass" || o.id === "mac") this.text(o.id === "grass" ? "2 STARS" : "5 STARS", c, r.y + 50, r.width, 13, u.dark, false);
+                this.text(h, c, r.y + r.height - 28, r.width, 16, l ? u.dark : u.red, false)
             }
             const s = e[0].rect;
             let i = t.popup.kind === "feed" ? "Feed with..." : "Smoke with...";
@@ -1483,7 +1803,7 @@
     }
     class Be {
         constructor() {
-            this.root = A("hud"), this.cash = A("hud-cash"), this.rep = A("hud-rep"), this.day = A("hud-day"), this.rent = A("hud-rent"), this.rentFill = A("hud-rent-fill"), this.toast = A("hud-toast"), this.quests = [A("quest-0"), A("quest-1"), A("quest-2")], this.cache = new Map
+            this.root = A("hud"), this.cash = A("hud-cash"), this.rep = A("hud-rep"), this.day = A("hud-day"), this.rent = A("hud-rent"), this.rentFill = A("hud-rent-fill"), this.toast = A("hud-toast"), this.coach = A("day-one-coach"), this.counterHelp = A("counter-help"), this.quests = [A("quest-0"), A("quest-1"), A("quest-2")], this.cache = new Map
         }
         set(t, e) {
             this.cache.get(t) !== e && (this.cache.set(t, e), t.textContent = e)
@@ -1494,11 +1814,16 @@
             const s = Math.ceil(t.timeLeft),
                 i = Math.floor(s / 60),
                 a = s % 60;
-            this.set(this.cash, `$${t.cash}`), this.set(this.rep, `${t.rep}`), this.set(this.day, `Day ${t.day}  ${i}:${a<10?"0":""}${a}`), this.set(this.rent, t.cash >= t.rent ? `Rent $${t.rent} covered!` : `Rent due at sundown: $${t.cash} / $${t.rent}`);
-            const r = `${(Math.max(0,Math.min(1,t.cash/t.rent))*100).toFixed(1)}%`;
+            this.set(this.cash, `$${t.cash}`), this.set(this.rep, `${t.rep}`), this.set(this.day, `Day ${t.day}  ${i}:${a<10?"0":""}${a}`), this.set(this.rent, t.dayRevenue >= t.rent ? `Rent $${t.rent} earned today!` : t.cash >= t.rent ? `Today $${t.dayRevenue} / $${t.rent} rent · savings cover it` : `Today $${t.dayRevenue} / $${t.rent} · need $${t.rent - t.cash} more`);
+            const r = `${(Math.max(0,Math.min(1,t.dayRevenue/t.rent))*100).toFixed(1)}%`;
             this.rentFill.style.width !== r && (this.rentFill.style.width = r);
             const c = t.toastTime > 0 && !!t.toast && !t.guideOpen;
             this.toast.hidden = !c, c && this.set(this.toast, t.toast);
+            const hint = t.phase === "playing" && !t.guideOpen && !t.paused ? t.coachHint() : "";
+            this.coach.hidden = !hint || c;
+            if (hint) this.set(this.coach, hint);
+            this.counterHelp.hidden = t.guideOpen || t.paused;
+            this.set(this.counterHelp, t.counterMessage());
             for (let h = 0; h < 3; h++) {
                 const l = t.quests[h],
                     f = this.quests[h];
@@ -1523,7 +1848,9 @@
         firebox: "firebox.webp",
         counter: "plate.webp",
         tables: "picnic.webp",
-        supplier: "macadamia.webp"
+        supplier: "macadamia.webp",
+        silo: "grass.webp",
+        menu: "cash.webp"
     };
     class Le {
         constructor(t) {
@@ -1661,12 +1988,14 @@
         popupAction(t) {
             const e = this.state;
             if (!e.popup) return;
+            e.sellArm = null;
             const s = e.popup.pen;
             t === "grass" || t === "mac" ? e.feed(s, t) : e.sendToSmoker(s, t === "apple" ? "apple" : "hickory")
         }
         activate(t) {
             const e = this.state;
-            t.kind === "pen" ? e.tapPen(t.index) : t.kind === "smoker" ? e.tapSmoker(t.index) : t.kind === "customer" ? e.tapCustomer(t.index) : t.kind === "popup" && this.popupAction(t.id)
+            t.kind !== "plate" && (e.sellArm = null);
+            t.kind === "pen" ? e.tapPen(t.index) : t.kind === "smoker" ? e.tapSmoker(t.index) : t.kind === "customer" ? e.tapCustomer(t.index) : t.kind === "plate" ? e.tapPlate(t.index) : t.kind === "popup" && this.popupAction(t.id)
         }
         ensureTarget(t, e) {
             let s = this.targets.get(t);
@@ -1715,7 +2044,14 @@
                     kind: "customer",
                     index: o
                 }));
-                this.place(c, Bt(o), this.customerLabel(o))
+                this.place(c, Bt(o), this.customerLabel(o));
+                c.dataset.canServe = String(t.servingPlateIndex(o) >= 0)
+            }
+            for (let o = 0; o < t.plates.length; o++) {
+                const r = `plate:${o}`;
+                s.add(r);
+                const c = this.ensureTarget(r, () => this.keyboardActivate({ kind: "plate", index: o }));
+                this.place(c, plateRect(t, o), this.plateLabel(o));
             }
             for (const o of dt(t, this.minHit())) {
                 const r = `popup:${o.id}`;
@@ -1730,7 +2066,7 @@
             const i = [...this.layer.querySelectorAll('[data-target^="popup:"]')];
             if (i.length && this.layer.firstElementChild !== i[0])
                 for (let o = i.length - 1; o >= 0; o--) this.layer.prepend(i[o]);
-            const a = t.plates.length ? `Counter plates: ${t.plates.map(o=>o.burnt?"burnt 1 star":`${o.stars} star${o.mac?" macadamia":""}`).join(", ")}.` : "Counter is empty.";
+            const a = t.plates.length ? `Shared counter plates: ${t.plates.map(o=>o.burnt?"burnt 1 star":`${o.stars} star${o.mac?" macadamia":""}`).join(", ")}. Plating stores food here. Tap a matching customer to serve.` : "Shared counter is empty. Tap a done smoker to move food here.";
             this.plateStatus.textContent !== a && (this.plateStatus.textContent = a)
         }
         keyboardActivate(t) {
@@ -1755,9 +2091,10 @@
                 i = `Pen ${t+1}`;
             if (s.state === "empty") return `${i}: empty. Buy a calf for $${M}${e.cash<M?" (not enough cash)":""}.`;
             if (s.state === "dying") return `${i}: cow died of hunger. Its pen will be empty shortly.`;
+            if (s.state === "zapping") return `${i}: cow is going into smoker ${s.zapSmoker + 1}.`;
             const a = s.feedCount > 0 ? ` Feed quality ${Ct(s).toFixed(1)} stars, macadamia ${s.macCount} of ${s.feedCount} feeds${J(s)?", macadamia beef":""}.` : " Not fed yet.";
             if (s.state === "ready") return `${i}: cow READY.${a} Choose smoking wood.`;
-            const o = s.fullness <= 0 ? ` Hungry, not growing. Feed within ${Math.max(0, Math.ceil(COW_STARVE_SECONDS - s.starveTime))} seconds or the cow dies.` : s.fullness <= rt ? " Can eat." : " Not hungry yet.";
+            const o = s.fullness <= 0 ? ` Hungry, not growing. Feed within ${Math.max(0, Math.ceil(e.starvationSeconds - s.starveTime))} seconds or the cow dies.` : s.fullness <= rt ? " Can eat." : " Not hungry yet.";
             return `${i}: growing, ${Math.floor(s.growth)}% grown, fullness ${Math.ceil(s.fullness)}%.${o}${a} Feed.`
         }
         smokerLabel(t) {
@@ -1770,14 +2107,22 @@
                 const o = s.heat < j ? "too cold" : s.heat > H ? "too hot" : "in the green";
                 return `${i}: cooking ${Math.floor(s.progress*100)}%, heat ${o}, ${s.wood==="apple"?"applewood":"hickory"}. Best possible ${a.stars} stars. Stoke.`
             }
-            return `${i}: done. Final ${a.stars} stars. Burns in ${Math.ceil(s.doneTimer)} seconds. Plate it.`
+            return `${i}: done. Final ${a.stars} stars. Burns in ${Math.ceil(s.doneTimer)} seconds. Tap to move it to the shared counter, not directly to a customer.`
         }
         customerLabel(t) {
             const e = this.state.customers[t];
             if (!e) return `Counter spot ${t+1}: no customer.`;
             const s = e.type === "tourist" ? "macadamia beef" : e.type === "critic" ? "a 4 star or better plate" : "any plate",
                 i = e.enter < 1 ? " Arriving." : "";
-            return `${U[e.type].label} at spot ${t+1} wants ${s}. Patience ${Math.ceil(e.patience/e.maxPatience*100)}%.${i} Serve.`
+            const selected = this.state.servingPlateIndex(t);
+            const plate = this.state.plates[selected];
+            const action = selected >= 0 ? `Tap to serve the ${plate.burnt ? 1 : plate.stars}-star${plate.mac ? " macadamia" : ""} plate from the shared counter to this guest.` : "No matching plate available yet.";
+            return `${this.state.customerName(t)} wants ${s}. Patience ${Math.ceil(e.patience/e.maxPatience*100)}%.${i} ${action}`
+        }
+        plateLabel(index) {
+            const e = this.state, plate = e.plates[index], value = e.plateSellValue(plate);
+            const what = plate.burnt ? "burnt, 1 star" : `${plate.stars} stars${plate.mac ? ", macadamia beef" : ""}`;
+            return `Counter plate ${index + 1}: ${what}. ${e.armedPlateIndex() === index ? `Press again to sell for $${value}.` : `Press twice to sell for $${value}.`}`;
         }
         popupLabel(t) {
             const e = this.state;
@@ -1791,6 +2136,7 @@
             deathMoo: "sfx_moo.flac",
             crunch: "sfx_crunch.flac",
             sizzle: "sfx_sizzle.flac",
+            zap: "sfx_sizzle.flac",
             cash: "sfx_cash.flac",
             fail: "sfx_fail.flac",
             ding: "sfx_ding.flac"
@@ -1897,8 +2243,8 @@
         play(t) {
             if (this.muted || this.suspendedByPause) return;
             const e = mt[t],
-                s = t === "sizzle" ? .45 / .7 : 1;
-            const rate = t === "deathMoo" ? .45 : t === "starvingMoo" ? .6 : t === "sadMoo" ? .78 : 1;
+                s = t === "sizzle" ? .45 / .7 : t === "zap" ? .55 / .7 : 1;
+            const rate = t === "zap" ? 2.4 : t === "deathMoo" ? .45 : t === "starvingMoo" ? .6 : t === "sadMoo" ? .78 : 1;
             try {
                 if (this.mode === "webaudio" && this.ctx && this.sfxGain) {
                     const i = this.buffers.get(e);
